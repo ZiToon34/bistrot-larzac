@@ -25,7 +25,7 @@
 
   /** Réglages du site : adresse de l'API et adresse du restaurant dans Booking A Table. */
   var CONFIG = {
-    apiUrl: 'https://resacodex-api.onrender.com',
+    apiUrl: 'https://api.bookatable.fr',
     slug: 'le-bistrot-larzac',
     cacheKey: 'bistrot-larzac-contenu',
   };

@@ -72,7 +72,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://res.cloudinary.com; connect-src 'self' https://resacodex-api.onrender.com; frame-src https://www.google.com; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://www.bookatable.fr"
+          "value": "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://res.cloudinary.com; connect-src 'self' https://api.bookatable.fr https://resacodex-api.onrender.com; frame-src https://www.google.com; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://www.bookatable.fr"
         }
       ]
     },
